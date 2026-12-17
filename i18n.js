@@ -1515,6 +1515,7 @@
     "Blockgrenze außen": "Block boundary outer",
     "Werkstoff-Block": "Material block",
     "Schalenschnitte": "Shell cuts",
+    "Schalenschnitte Spezialblockschnitt": "Shell cuts special block cut",
     "Schalentrennung": "Shell separation",
     "Ober-/Unterschale schneiden (Trapez)": "Cut upper/lower shell (trapezoid)",
     "Ober-/Unterseite auseinanderziehen (mm)": "Pull upper/lower apart (mm)",
